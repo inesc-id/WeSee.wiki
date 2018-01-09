@@ -7,4 +7,6 @@ WeSee is a dynamic visualization tool for Web Services (WS) i.e. SOAP, REST, etc
 Links to [[graphical libraries]]
 
 The web server is based on [spring server](spring.io). 
-The database part is constructed on simple [sqlite3](sqlite.org) to collect data and siplify shared memory issues.
+The database part is constructed on [mysql](http://mysql.com/) to collect data and siplify shared memory issues.
+
+[[How to install]]
